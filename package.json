@@ -1,0 +1,26 @@
+{
+  "name": "practica_api",
+  "version": "1.0.0",
+  "description": "practica de api para el SENA",
+  "main": "index.js",
+  "type": "module",
+  "homepage": "https://github.com/juanpiso090-design/Practica_API#readme",
+  "bugs": {
+    "url": "https://github.com/juanpiso090-design/Practica_API/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/juanpiso090-design/Practica_API.git"
+  },
+  "license": "ISC",
+  "author": "Juan",
+  "scripts": {
+  "start": "nodemon index.js"
+},
+  "dependencies": {
+    "express": "^5.2.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
